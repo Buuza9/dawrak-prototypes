@@ -1,0 +1,29 @@
+/* ticket: the app banner under the ticket, and the SMS preview. The ticket shape itself is in core/app.css. */
+
+/* app banner */
+.appban { display: flex; align-items: center; gap: 14px; width: 100%; margin-top: 20px; padding: 14px 14px 14px 12px; border-radius: 22px; background: var(--teal-deep); color: var(--cream); text-align: right; box-shadow: var(--sh-card); position: relative; overflow: hidden; }
+.appban::after { content: ""; position: absolute; left: -30px; top: -40px; width: 140px; height: 140px; border-radius: 50%; background: radial-gradient(circle, rgba(230, 177, 58, .2), transparent 70%); }
+.appban .ab-ic { width: 52px; height: 52px; border-radius: 15px; background: var(--teal); display: grid; place-items: center; flex: none; box-shadow: inset 0 0 0 1px var(--teal-track); }
+.appban b { display: block; font: 800 15.5px/1.35 var(--f-display); }
+.appban span { font: 600 12.5px/1.5 var(--f-body); color: #a9bdb5; }
+.appban > svg { width: 22px; height: 22px; color: var(--yellow); flex: none; }
+
+/* ---------- SMS preview (messages app) ---------- */
+.msgs { position: absolute; inset: 0; display: flex; flex-direction: column; background: #f6f3ec; }
+.msgs .m-top { flex: none; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: calc(var(--sat) + 16px) 16px 12px; background: rgba(238, 233, 222, .92); border-bottom: 1px solid #ddd5c2; }
+.msgs .m-av { width: 54px; height: 54px; border-radius: 50%; background: var(--teal); display: grid; place-items: center; }
+.msgs .m-name { font: 700 14px/1.2 -apple-system, system-ui, var(--f-body); color: #222; direction: ltr; }
+.msgs .m-sub { font: 600 11.5px/1.2 var(--f-body); color: #888; }
+.msgs .m-body { flex: 1; overflow-y: auto; padding: 18px 14px; display: flex; flex-direction: column; gap: 6px; }
+.msgs .m-day { text-align: center; font: 600 11.5px/1.4 var(--f-body); color: #8b8b8b; margin: 6px 0 4px; }
+.bubble { align-self: flex-start; max-width: 82%; background: #e6e3dc; color: #1b1b1b; padding: 10px 14px; border-radius: 20px 20px 20px 6px; font: 500 15.5px/1.55 var(--f-body); animation: fadeUp .45s var(--ease) both; }
+.bubble + .bubble { margin-top: 4px; }
+.bubble .num { font-family: var(--f-body); font-weight: 600; }
+.bubble .lnk { display: inline-flex; align-items: center; min-height: 44px; margin: -8px 0 -10px; color: #0a62d0; text-decoration: underline; text-underline-offset: 3px; font: 600 15.5px/1.2 -apple-system, system-ui, sans-serif; direction: ltr; unicode-bidi: isolate; }
+.msgs .m-hint { flex: none; margin: 0 auto calc(var(--sab) + 18px); display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 18px; border-radius: 24px; background: var(--teal); color: var(--cream); font: 700 14px/1 var(--f-body); box-shadow: var(--sh-float); animation: nudge 1.8s var(--ease) infinite; }
+.msgs .m-hint svg { width: 18px; height: 18px; color: var(--yellow); }
+@keyframes nudge { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+.msgs .m-tag { position: absolute; top: calc(var(--sat) + 14px); right: 14px; }
+.msgs .m-meta { align-self: flex-start; font: 600 11px/1.4 var(--f-body); color: #9a9a9a; margin: 2px 6px 0; }
+.msgs .m-input { flex: none; display: flex; align-items: center; gap: 8px; padding: 8px 14px calc(var(--sab) + 10px); }
+.msgs .m-input span { flex: 1; height: 36px; border-radius: 18px; border: 1px solid #d8d2c4; display: flex; align-items: center; padding: 0 14px; color: #a9a39a; font: 500 13.5px/1 var(--f-body); background: #fff; }

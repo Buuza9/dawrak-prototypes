@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دورك: art gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700;800;900&family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="brand.css"><script src="art.js"></script>
+<style>body{padding:20px}.g{display:grid;grid-template-columns:repeat(4,240px);gap:12px}.g>div{height:170px;border-radius:16px;overflow:hidden;background:#fff;position:relative}.g>div>span{position:absolute;bottom:4px;right:6px;background:#fff;font:700 11px Cairo;padding:2px 6px;border-radius:6px}.icons{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;color:var(--teal)}</style></head>
+<body><div class="g" id="g"></div><div class="icons" id="i"></div>
+<script>
+const items=[];for(let v=0;v<6;v++)items.push(['interior '+v,Art.interior(v)]);for(let v=0;v<4;v++)items.push(['fade '+v,Art.fade(v)]);
+['nader','salem','ahmed','malik','omar','taha','khaled','yusuf','kid'].forEach(k=>items.push([k,Art.portrait(k)]));
+items.push(['beard0',Art.beard(0)],['beard1',Art.beard(1)],['store',Art.storefront('استوديو نادر',0)],['map',Art.map()],['map dark',Art.map({dark:true})],['qr',Art.qr('x',170)],['logo','<div style="background:#13453b;height:100%;display:grid;place-items:center">'+Art.logo(110)+'</div>'],['mosque',Art.mosque()],['moon','<div style="background:#13453b;height:100%">'+Art.moon()+'</div>']);
+g.innerHTML=items.map(([n,s])=>`<div>${s}<span>${n}</span></div>`).join('');
+i.innerHTML=Ico.names.map(n=>`<div title="${n}">${Ico(n,26)}</div>`).join('');
+</script></body></html>

@@ -1,0 +1,17 @@
+/* دورك dashboard · shop profile. */
+
+/* ---------- Shop profile ---------- */
+.prof-main > .pane + .pane { margin-top: 14px; }
+.hours-row { display: flex; align-items: center; gap: 12px; min-height: 50px; border-bottom: 1px solid var(--line-soft); }
+.hours-row b { width: 80px; font: 700 14px/1 var(--f-body); }
+.hours-row > span { flex: 1; font: 600 13px/1 var(--f-body); color: var(--teal); }
+.hours-row.off span { color: var(--muted); }
+@media (min-width: 1024px) { .prof-grid { display: grid; grid-template-columns: 1fr 340px; gap: 18px; align-items: start; } .prof-grid aside .sec-t { margin-top: 0; } }
+.cust-prev { overflow: hidden; }
+.cp-art { height: 150px; }
+.cp-b { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; }
+.cp-b > b { font: 800 19px/1.3 var(--f-display); color: var(--teal); }
+.cp-b > small { display: flex; align-items: center; gap: 4px; font: 500 13px/1 var(--f-body); color: var(--muted); }
+.cp-chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 4px 0; }
+.cp-acts { display: flex; gap: 8px; }
+.cp-acts span { width: 42px; height: 42px; border-radius: 50%; background: var(--paper); color: var(--teal); display: grid; place-items: center; }

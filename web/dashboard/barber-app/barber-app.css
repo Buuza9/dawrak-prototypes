@@ -1,0 +1,54 @@
+/* دورك dashboard · the barber's own view. */
+
+/* ---------- Barber's own view ---------- */
+.bphone { max-width: 430px; margin: 0 auto; min-height: 100%; }
+.bl { padding: 20px 20px 40px; display: flex; flex-direction: column; }
+.bl .en-top { margin-bottom: 14px; }
+.bl h1 { margin: 0; text-align: center; font: 800 24px/1.3 var(--f-display); color: var(--teal); }
+.bl > p { text-align: center; margin: 4px 0 18px; }
+.pin-dots { display: flex; justify-content: center; gap: 16px; margin: 22px 0 6px; }
+.pin-dots i { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--teal); transition: background var(--t-fast), transform var(--t-fast) var(--ease-spring); }
+.pin-dots i.on { background: var(--teal); transform: scale(1.1); }
+.pin-hint { text-align: center; font-size: 13px; margin: 6px 0 14px; }
+.keypad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px; }
+.keypad button { min-height: 58px; border-radius: 20px; background: var(--white); box-shadow: var(--sh-soft); color: var(--teal); display: grid; place-items: center; transition: transform var(--t-fast) var(--ease), background var(--t-fast); }
+.keypad button:active { transform: scale(.94); background: var(--yellow-soft); }
+.keypad .num { font-size: 24px; font-weight: 600; }
+.keypad .kp-s { font: 700 13px/1 var(--f-body); background: transparent; box-shadow: none; color: var(--muted); }
+.bside { display: none; }
+.bd { padding: 14px 16px 40px; }
+.bd-h { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.bd-h small { display: block; font: 600 12.5px/1.3 var(--f-body); color: var(--muted); }
+.bd-h b { display: block; font: 800 18px/1.3 var(--f-display); color: var(--teal); }
+.bd-stats { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--white); border-radius: 20px; padding: 10px 4px; box-shadow: var(--sh-soft); margin-bottom: 12px; }
+.bd-stats div { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.bd-stats div + div { border-inline-start: 1px solid var(--line-soft); }
+.bd-stats b { font: 600 22px/1 var(--f-mono); color: var(--teal); }
+.bd-stats b .tm { font: 700 12px/1 var(--f-body); }
+.bd-stats b .tm .num { font-size: 18px; }
+.bd-stats small { font: 600 12px/1 var(--f-body); color: var(--muted); }
+.brk, .bd-chair { display: flex; align-items: center; gap: 12px; padding: 12px 14px; margin-bottom: 12px; color: var(--teal); }
+.brk { background: var(--yellow-soft); }
+.brk b, .bd-chair b { display: block; font: 700 14.5px/1.3 var(--f-body); color: var(--ink); }
+.brk small, .bd-chair small { display: block; font: 500 12.5px/1.4 var(--f-body); color: var(--muted); }
+.bd-chair { box-shadow: 0 0 0 2px var(--teal), var(--sh-soft); }
+.bd-next { --cut: 62%; margin: 4px 0 8px; }
+.bn-top { padding: 18px 18px 24px; display: flex; flex-direction: column; gap: 4px; }
+.bn-top small { font: 600 12px/1 var(--f-body); color: rgba(240, 231, 209, .7); }
+.bn-top b { font: 800 22px/1.3 var(--f-display); }
+.bn-top > span { display: flex; align-items: center; gap: 8px; font: 600 13px/1 var(--f-body); color: rgba(240, 231, 209, .85); }
+.bn-bot { display: flex; align-items: center; justify-content: space-between; padding: 16px 18px 18px; gap: 10px; }
+.bn-bot .tm { color: var(--yellow); font: 700 15px/1 var(--f-body); }
+.bn-bot .tm .num { font-size: 32px; }
+.bd-tools { display: flex; flex-direction: column; gap: 8px; margin: 16px 0 12px; }
+.bd-tools .row-line { background: var(--white); border-radius: 18px; padding: 8px 14px; border: 0; }
+@media (min-width: 1024px) {
+  .bphone { max-width: 980px; display: grid; grid-template-columns: 430px 1fr; gap: 40px; padding: 30px 30px 0; }
+  .bl, .bd { background: var(--white); border-radius: 36px; box-shadow: var(--sh-card); border: 8px solid var(--ink); max-height: calc(100dvh - 60px); overflow-y: auto; }
+  .bd .bd-stats, .bd .bd-tools .row-line, .bl .keypad button { box-shadow: none; background: var(--paper); }
+  .bd .trow { --nb: var(--white); background: var(--paper); box-shadow: none; }
+  .bside { display: block; align-self: center; color: var(--teal); }
+  .bside h3 { margin: 0 0 8px; font: 800 26px/1.3 var(--f-display); }
+  .bside p { margin: 0 0 16px; font: 500 16px/1.7 var(--f-body); color: var(--muted); max-width: 420px; }
+}
+.keypad { direction: ltr; }

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>استوديو نادر · احجز دورك</title>
+<!-- Only a redirect: each feature has its own page. #<screen> (old links) opens the page that holds that screen; no hash opens booking/. -->
+<script src="core/routes.js"></script>
+<script>
+  (function () {
+    var h = location.hash, name = h.slice(1).split('?')[0], r = window.ROUTES && window.ROUTES[name];
+    location.replace((r ? r[0] : 'booking') + '/index.html' + (r ? h : ''));
+  })();
+</script>
+</head>
+<body>
+<noscript><a href="booking/index.html">صفحة الحجز</a></noscript>
+</body>
+</html>

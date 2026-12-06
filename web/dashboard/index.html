@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f0e7d1">
+<title>دورك · لوحة المحل</title>
+<!-- دورك shop dashboard: one page per feature (<feature>/index.html). This page only redirects:
+     #<screen> goes to the feature page that has it (core/routes.js), no hash goes to today/. -->
+<script src="core/routes.js"></script>
+<script>
+  (function () {
+    var hash = location.hash, name = decodeURIComponent(hash.slice(1).split('?')[0]);
+    var r = window.ROUTES[name];
+    location.replace((r ? r[0] : 'today') + '/index.html' + (r ? hash : ''));
+  })();
+</script>
+</head>
+<body><noscript>الرجاء تفعيل JavaScript لتشغيل النموذج. <a href="today/index.html">لوحة المحل</a></noscript></body>
+</html>

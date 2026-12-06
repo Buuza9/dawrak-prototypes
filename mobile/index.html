@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f0e7d1">
+<title>دورك · تطبيق الزبون</title>
+<!-- Every feature is its own page (splash/, home/, shop/ …). This page only sends you to one:
+     the feature that holds the screen in the hash (index.html#live → ticket/index.html#live), or splash/. -->
+<script src="core/routes.js"></script>
+<script>
+  (function () {
+    var h = location.hash.slice(1), name = h.split('?')[0];
+    var r = window.ROUTES && window.ROUTES[name];
+    location.replace((r ? r[0] : 'splash') + '/index.html' + (r ? location.hash : '#splash'));
+  })();
+</script>
+</head>
+<body><noscript><a href="splash/index.html">افتح التطبيق</a></noscript></body>
+</html>

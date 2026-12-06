@@ -1,0 +1,17 @@
+/* دورك dashboard · more (phone menu). */
+
+/* ---------- More ---------- */
+.more-plan { display: block; width: 100%; text-align: start; --cut: 42%; margin-bottom: 4px; padding: 0; }
+.mp-top { display: flex; align-items: center; gap: 10px; padding: 16px 18px 20px; }
+.mp-top b { flex: 1; font: 700 14px/1 var(--f-body); color: var(--cream); }
+.mp-top b .num { font-size: 20px; color: var(--yellow); }
+.mp-top b small { opacity: .7; font-weight: 500; }
+.more-plan .pc-badge { background: var(--yellow); color: var(--teal-deep); font: 800 12px/1 var(--f-body); padding: 6px 10px; border-radius: 99px; }
+.mp-m { padding: 6px 18px; display: grid; grid-template-columns: 150px 1fr; align-items: center; gap: 10px; font: 600 12.5px/1 var(--f-body); color: rgba(240, 231, 209, .85); }
+.mp-m:last-child { padding-bottom: 18px; }
+.mp-m > span { display: flex; gap: 6px; align-items: center; }
+.mp-m b { color: var(--cream); font-size: 13px; margin-inline-start: auto; }
+.mp-m .meter { background: var(--teal-track); }
+.mp-m .meter i { background: var(--yellow); }
+.more-list { padding: 2px 14px; }
+@media (min-width: 1024px) { .more-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; } .more-plan { max-width: 560px; } }

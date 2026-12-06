@@ -1,0 +1,29 @@
+/* home/ styles */
+/* pull to refresh + torn stub */
+.a-ptr { position: absolute; top: calc(var(--sat) + 4px); left: 50%; transform: translate(-50%, -40px); opacity: 0; z-index: 6; transition: transform .3s var(--ease), opacity .3s; pointer-events: none; }
+.a-ptr-tk { display: flex; height: 40px; border-radius: 12px; overflow: hidden; box-shadow: var(--sh-float); }
+.a-ptr-a { display: flex; align-items: center; gap: 6px; padding: 0 12px; background: var(--paper); color: var(--teal); font: 800 13px/1 var(--f-body); white-space: nowrap; }
+.a-ptr-b { width: 26px; background: var(--yellow); border-right: 2px dashed rgba(13, 52, 44, .3); transition: transform .25s var(--ease); transform-origin: 100% 0; }
+.a-ptr.ready .a-ptr-b { transform: rotate(14deg) translateY(2px); }
+.a-ptr.ready svg { transform: rotate(180deg); transition: transform .25s; }
+
+/* area sheet */
+.a-sh-p { margin: 0 0 10px; font: 500 14px/1.6 var(--f-body); color: var(--sub); }
+.a-arow { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 58px; padding: 8px 4px; border-bottom: 1px solid var(--hair); text-align: right; color: var(--head); }
+.a-arow:last-child { border-bottom: 0; }
+.a-arow > span:not(.a-radio) { flex: 1; display: flex; flex-direction: column; }
+.a-arow b { font: 800 15.5px/1.35 var(--f-display); }
+.a-arow small { font: 600 12.5px/1.4 var(--f-body); color: var(--sub); }
+.a-arow.me { background: var(--soft); border-radius: 16px; padding: 10px 12px; border: 0; margin-bottom: 4px; }
+.a-arow.me > svg:first-child { color: var(--head); }
+.a-radio { width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--hair); flex: none; position: relative; }
+.a-arow.on .a-radio { border-color: var(--head); }
+.a-arow.on .a-radio::after { content: ""; position: absolute; inset: 3px; border-radius: 50%; background: var(--head); }
+/* ---------- REBOOK sheet ---------- */
+.c-rb-top { display: flex; gap: 14px; align-items: center; }
+.c-rb-art { width: 92px; height: 92px; border-radius: 20px; flex: none; }
+.c-rb-top h2 { margin: 6px 0 0; }
+.c-sugg { --cut: 50%; display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 18px; border: 0; }
+.c-sugg b { display: block; font: 800 15px/1.4 var(--f-body); color: var(--head); }
+.c-sugg .grow > span { font: 500 12.5px/1.5 var(--f-body); color: var(--sub); }
+.c-sugg-t { font: 600 22px/1 var(--f-mono); color: var(--head); }

@@ -1,0 +1,33 @@
+/* splash/ styles */
+/* دورك customer app · agent A: onboarding, home, search, explore. Every class starts with .a- */
+
+/* ================= splash ================= */
+.a-splash { position: absolute; inset: 0; background: radial-gradient(120% 70% at 50% 42%, #1d5a4d 0%, var(--teal) 48%, var(--teal-deep) 100%); color: var(--cream); overflow: hidden; display: grid; place-items: center; }
+.a-sp-glow { position: absolute; left: 50%; top: 44%; width: 420px; height: 420px; margin: -210px 0 0 -210px; border-radius: 50%; background: radial-gradient(circle, rgba(230, 177, 58, .22), rgba(230, 177, 58, 0) 62%); animation: aGlow 1.2s var(--ease) .1s both; }
+.a-sp-rings { position: absolute; left: 50%; top: 56px; width: 0; height: 0; }
+.a-sp-rings i { position: absolute; left: -90px; top: -90px; width: 180px; height: 180px; border-radius: 50%; border: 1.5px solid rgba(240, 231, 209, .16); opacity: 0; animation: aRing 1.6s var(--ease) both; }
+.a-sp-rings i:nth-child(1) { animation-delay: .55s; }
+ .a-sp-rings i:nth-child(2) { animation-delay: .8s; }
+ .a-sp-rings i:nth-child(3) { animation-delay: 1.05s; }
+.a-sp-center { position: relative; display: flex; flex-direction: column; align-items: center; margin-top: -40px; }
+.a-sp-mark { width: 150px; height: 112px; overflow: visible; animation: aMarkIn .7s var(--ease-spring) .05s both; }
+.a-sp-d { stroke: var(--teal); stroke-width: 2.6; stroke-linecap: round; fill: none; stroke-dasharray: 4.2; stroke-dashoffset: 4.2; animation: aDash .22s var(--ease) both; }
+.a-sp-d1 { animation-delay: .55s; }
+ .a-sp-d2 { animation-delay: .66s; }
+ .a-sp-d3 { animation-delay: .77s; }
+.a-sp-stub { transform-box: fill-box; transform-origin: 0% 100%; animation: aStub .55s var(--ease) 1.2s both; }
+.a-sp-shine { animation: aShine .7s ease-in-out 1s both; }
+.a-sp-word { overflow: hidden; margin-top: -4px; padding: 0 10px 6px; }
+.a-sp-word span { display: block; font: 900 74px/1.05 var(--f-display); color: var(--yellow); letter-spacing: -.02em; animation: aRise .55s var(--ease) .72s both; }
+.a-sp-tag { margin-top: 10px; font: 700 19px/1.3 var(--f-display); color: var(--cream); letter-spacing: .01em; animation: aUp .5s var(--ease) 1.3s both; }
+.a-sp-hi { margin-top: 12px; padding: 7px 14px; border-radius: 999px; background: rgba(240, 231, 209, .1); font: 600 14px/1.4 var(--f-body); color: #cfe0d8; animation: aUp .5s var(--ease) 1.5s both; }
+.a-sp-foot { position: absolute; bottom: calc(var(--sab) + 30px); left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; color: #8fb0a5; font: 600 12px/1 var(--f-body); animation: fadeIn .6s .4s both; }
+.a-sp-bar { width: 84px; height: 3px; border-radius: 2px; background: rgba(240, 231, 209, .14); overflow: hidden; }
+.a-sp-bar i { display: block; height: 100%; background: var(--yellow); border-radius: 2px; transform-origin: right; animation: aBar 2.3s linear both; }
+@keyframes aGlow { from { opacity: 0; transform: scale(.6); } to { opacity: 1; transform: none; } }
+@keyframes aRing { 0% { opacity: .9; transform: scale(.5); } 100% { opacity: 0; transform: scale(2.3); } }
+@keyframes aMarkIn { from { opacity: 0; transform: translateX(-140px) rotate(-30deg) scale(.55); } to { opacity: 1; transform: none; } }
+@keyframes aDash { to { stroke-dashoffset: 0; } }
+@keyframes aStub { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(9deg) translateX(1px); } 60% { transform: rotate(-4deg); } 82% { transform: rotate(2deg); } }
+@keyframes aShine { from { transform: translateX(0); } to { transform: translateX(84px); } }
+@keyframes aRise { from { transform: translateY(105%); opacity: 0; } to { transform: none; opacity: 1; } }

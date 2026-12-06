@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>دورك — لوحة الإدارة</title>
+  <meta name="description" content="Clickable prototype of the Dawrak admin dashboard for the Dawrak team (sample data).">
+  <noscript><meta http-equiv="refresh" content="0; url=sign-in/index.html"></noscript>
+  <script src="core/routes.js"></script>
+  <script>
+    /* Each feature is its own page; this file only sends you there. A hash such as #billing opens that page. */
+    location.replace(Routes.href(location.hash, null, ''));
+  </script>
+</head>
+<body style="font-family:sans-serif;padding:24px">
+  <a href="sign-in/index.html">افتح لوحة الإدارة</a>
+</body>
+</html>

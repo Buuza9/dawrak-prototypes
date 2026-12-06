@@ -1,0 +1,58 @@
+/* دورك dashboard · customers and block time. */
+
+/* ---------- Customers ---------- */
+.autoblock { display: flex; align-items: center; gap: 12px; padding: 14px 16px; margin-bottom: 12px; flex-wrap: wrap; }
+.autoblock .grow { min-width: 200px; }
+.autoblock b { display: block; font: 800 15px/1.4 var(--f-display); color: var(--teal); }
+.autoblock small { display: block; font: 500 13px/1.55 var(--f-body); color: var(--muted); }
+.cu-chips { margin-bottom: 10px; }
+.cu-list { padding: 6px; overflow: hidden; }
+.cu-row { display: flex; align-items: center; gap: 10px; min-height: 64px; padding: 8px 10px; border-radius: 16px; }
+.cu-row:hover { background: var(--paper); }
+.cu-row.on { background: var(--teal-soft); }
+.cu-n { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; }
+.cu-n b { display: block; font: 700 14.5px/1.3 var(--f-body); }
+.cu-n small { display: block; font: 500 12px/1.4 var(--f-body); color: var(--muted); }
+.cu-row + .cu-row { border-top: 1px solid var(--line-soft); }
+.cd-top { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.cd-top b { display: block; font: 800 19px/1.3 var(--f-display); color: var(--teal); }
+.cd-top small { display: block; font: 500 13px/1.6 var(--f-mono); color: var(--muted); }
+.cd-top .grow { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+.cd-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
+.cd-stats div { background: var(--paper); border-radius: 16px; padding: 12px 6px; text-align: center; display: flex; flex-direction: column; gap: 4px; }
+.cd-stats b { font: 600 22px/1 var(--f-mono); color: var(--teal); }
+.cd-stats b .pr { font: 700 12px/1 var(--f-body); }
+.cd-stats b .pr .num { font: 600 20px/1 var(--f-mono); }
+.cd-stats small { font: 600 12px/1 var(--f-body); color: var(--muted); }
+.cd-stats .al b { color: var(--alert); }
+.cd-block { background: var(--paper); border-radius: 16px; padding: 10px 12px; border: 0; margin-bottom: 4px; }
+.cd-book { margin-top: 16px; }
+@media (min-width: 1024px) {
+  .cu-grid { display: grid; grid-template-columns: 1fr 380px; gap: 18px; align-items: start; }
+  .cu-h, .cu-row { display: grid; grid-template-columns: 1.6fr 1fr .6fr .9fr 110px; align-items: center; gap: 10px; }
+  .cu-h { padding: 12px 10px 8px; font: 700 12.5px/1 var(--f-body); color: var(--muted); }
+  .cu-detail { position: sticky; top: 0; }
+}
+
+/* ---------- Block time ---------- */
+.bform { display: flex; flex-direction: column; gap: 14px; }
+.bform .seg { display: flex; }
+.bform .seg button { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 5px; }
+.wk { margin-bottom: 14px; overflow-x: auto; }
+.wk-grid { display: grid; grid-template-columns: 120px repeat(7, minmax(96px, 1fr)); gap: 6px; min-width: 860px; }
+.wk-d { font: 700 13px/1 var(--f-body); color: var(--muted); text-align: center; padding: 8px 0; border-radius: 10px; }
+.wk-d.today { background: var(--teal); color: var(--cream); }
+.wk-w { display: flex; align-items: center; gap: 8px; font: 700 14px/1 var(--f-body); color: var(--teal); }
+.wk-w .row-ico { width: 30px; height: 30px; border-radius: 50%; }
+.wk-c { min-height: 54px; background: var(--paper); border-radius: 12px; padding: 4px; display: flex; flex-direction: column; gap: 4px; }
+.wk-c.fri { background: var(--line-soft); }
+.wk-k { display: flex; align-items: center; gap: 5px; padding: 5px 7px; border-radius: 8px; font: 700 11px/1.25 var(--f-body); text-align: start; }
+.wk-k small { display: block; font: 600 10px/1.2 var(--f-mono); opacity: .8; }
+.k-break { background: var(--yellow-soft); color: #7a5a12; }
+.k-off { background: var(--teal-soft); color: var(--teal); }
+.k-multi { background: var(--alert-soft); color: var(--alert); }
+.k-friday { background: var(--teal); color: var(--cream); }
+.row-ico.k-break, .row-ico.k-off, .row-ico.k-multi, .row-ico.k-friday { width: 40px; height: 40px; border-radius: 12px; }
+.kb small .rep { color: var(--teal); font-weight: 700; }
+.kb .icon-btn { box-shadow: none; background: var(--paper); }
+@media (min-width: 1024px) { .blk-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; } }

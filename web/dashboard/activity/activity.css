@@ -1,0 +1,21 @@
+/* دورك dashboard · activity feed. */
+
+/* ---------- Activity ---------- */
+.feed { display: flex; flex-direction: column; gap: 10px; }
+.feed-i { display: flex; align-items: flex-start; gap: 12px; padding: 14px; background: var(--white); border-radius: 20px; box-shadow: var(--sh-soft); color: var(--muted); position: relative; }
+.feed-i.unread::before { content: ""; position: absolute; top: 18px; inset-inline-end: 12px; width: 8px; height: 8px; border-radius: 50%; background: var(--yellow); }
+button.feed-i > svg:last-child { align-self: center; flex: none; }
+.fi-ico { width: 42px; height: 42px; border-radius: 14px; display: grid; place-items: center; background: var(--paper); color: var(--teal); }
+.k-late { background: var(--yellow); color: var(--teal-deep); }
+.k-new { background: var(--yellow-soft); color: #7a5a12; }
+.k-cancel, .k-block { background: var(--alert-soft); color: var(--alert); }
+.k-queue { background: #e4ead9; color: #3f6b4e; }
+.k-sms { background: var(--teal-soft); color: var(--teal); }
+.fi-top { display: flex; align-items: baseline; gap: 10px; justify-content: space-between; }
+.fi-top b { font: 700 14.5px/1.4 var(--f-body); color: var(--ink); }
+.fi-top small { font: 600 11.5px/1 var(--f-body); color: var(--muted); white-space: nowrap; padding-inline-end: 14px; }
+.fi-sub { display: block; font: 500 12.5px/1.45 var(--f-body); }
+.fi-msg { margin: 10px 0 2px; padding: 10px 12px; border-radius: 4px 16px 16px 16px; background: var(--paper); font: 600 13px/1.5 var(--f-body); color: var(--teal); }
+.late-i { box-shadow: 0 0 0 2px var(--yellow), var(--sh-soft); }
+.late-i .late-a .btn { flex: 0 1 auto; }
+@media (min-width: 1024px) { .act-grid { display: grid; grid-template-columns: 1fr 320px; gap: 18px; align-items: start; } }
